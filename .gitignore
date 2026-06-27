@@ -1,0 +1,43 @@
+# Visual Studio user-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache
+.vs/
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x86/
+x64/
+
+# Compiled files
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# Log files
+*.log
+
+# Test results
+TestResults/
+*.trx
+
+# NuGet packages
+packages/
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# JetBrains Rider
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
